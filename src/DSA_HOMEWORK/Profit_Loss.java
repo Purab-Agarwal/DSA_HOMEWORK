@@ -15,7 +15,7 @@ public class Profit_Loss {
             System.out.println("Profit is: " + (Profit));
             System.out.println("Profit Percent: " + (Profit*100/cp) + "%");
         }
-        if (sp < cp) {
+        else if (sp < cp) {
             double Loss = cp - sp;
             System.out.println("Loss is: " + (Loss));
             System.out.println("Loss Percentage: " + (Loss*100/cp) + "%");
